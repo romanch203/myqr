@@ -1,0 +1,2 @@
+# myqr
+dynamic qr 
